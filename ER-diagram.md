@@ -1,1 +1,1 @@
-![ER diagram](https://github.com/HideakiSaito/r1/blob/master/erd.pdf)
+![ER diagram](https://github.com/HideakiSaito/r1/blob/master/erd.jpg)
